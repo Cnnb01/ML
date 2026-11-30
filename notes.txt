@@ -6,3 +6,6 @@
 - So for the rule based system we write multiple if statements for each rule thus end up having a very large codebase which is difficult to manage then use it in the sw but with the ML system we use data which has features and predicted inputs to train the model then incorporate it into the sw to determine wheather email is spam/not spam
 
 1.3 Supervised ML
+- The spam example from the second lesson worked exactly the same way; we showed the machine examples of spam and non-spam messages, and by looking at these examples the algorithm picked up the patterns eg, that the word "deposit" makes a message more likely to be spam.
+- That's the idea behind supervised ml: in all these cases we have a label, and this is how we *supervise* the machine.teaching it by showing examples. From these examples the machine learns the patterns and uses them to generalize to new cases eg, predicting the price of a car we have never seen before.
+- However, most times we extract features, and tell the model what exactly we want it to predict: 1 means spam, 0 means not spam. Most models don't care that 1 means spam - to them it's just a number.
